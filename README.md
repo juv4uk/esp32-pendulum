@@ -19,6 +19,8 @@
 
 # esp32-pendulum
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 Вимірювання **періоду**, **Q**, затухання та **g** фізичного маятника через AS5600 на ESP32-S3.
 
 Дві цілі: реальний вимірювальний інструмент + навчальний проєкт з C (без абстрактних вправ).
@@ -111,6 +113,10 @@ AS5600 (0..4095, wrap)
 
 
 ## Ліцензія та походження
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Оригінальна авторська робота цього репозиторію, на яку автор має права, — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужий код, upstream, форки, vendor, submodule, SDK, залежності, зовнішні дані, корпуси, моделі та медіа лишаються під власними ліцензіями, attribution і NOTICE; кореневий LICENSE не перелицензовує автоматично весь вміст.
 
