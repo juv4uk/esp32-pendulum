@@ -116,9 +116,9 @@ AS5600 (0..4095, wrap)
 
 ## Ліцензія та походження
 
-**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+**Авторство.** Авторська робота в цьому репозиторії є роботою AHAPXICT. Машина чи програмний інструмент не має суб'єктності й не може бути автором або співавтором; використання інструмента не надає йому частки авторства чи прав на твір. Не приписуй роботу власника машині або іншій людині й не применшуй його внесок.
 
-**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
+**Authorship.** The authored work in this repository is the work of AHAPXICT. A machine or software tool has no authorship subjectivity and cannot be an author or co-author; using a tool gives it no authorship share or rights in the work. Do not attribute the owner's work to a machine or another person, or diminish the owner's contribution.
 
 Оригінальна авторська робота цього репозиторію, на яку автор має права, — під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Чужий код, upstream, форки, vendor, submodule, SDK, залежності, зовнішні дані, корпуси, моделі та медіа лишаються під власними ліцензіями, attribution і NOTICE; кореневий LICENSE не перелицензовує автоматично весь вміст.
 
